@@ -1,0 +1,3 @@
+/fobot
+Typingbot
+Kalbot
